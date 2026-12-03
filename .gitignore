@@ -1,0 +1,8 @@
+# Third-party source documents: listed in sources/README.md, not redistributed
+sources/*.pdf
+# Drafts, worksheets and build files stay private; only the final paper is public
+paper/*
+!paper/Bih Brandy Sango - Solar Tax Wedge Working Paper (1 Dec 2026, public version).pdf
+__pycache__/
+*.pyc
+.venv/

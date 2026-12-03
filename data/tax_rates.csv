@@ -1,0 +1,31 @@
+country,component,hs_code,duty_pct,duty_low,duty_high,vat_pct,status,source,location,note
+Cameroon,panel,8541.43,0,0,0,0,official,GOGLA-APELCA Customs Handbook Cameroon 2024,p.12-14,Finance Law 2024 s.5 waiver (2 years renewable); VAT waiver since 2012 (CGI s.128)
+Cameroon,battery,8507.60/8507.80,0,0,0,0,official,GOGLA-APELCA Customs Handbook Cameroon 2024,p.12-16,
+Cameroon,inverter_controller,8504.40/8537.10,0,0,0,0,official,GOGLA-APELCA Customs Handbook Cameroon 2024,p.16-17,
+Cameroon,bos,8536.50/8536.20/8544,10,0,20,0,official,GOGLA-APELCA Customs Handbook Cameroon 2024,p.17,cables 0%; switches and breakers 20%; VAT 0%; midpoint used; cables given at heading level 8544 in the handbook
+Cameroon,fridge,8418.29,30,30,30,19.25,official,GOGLA-APELCA Customs Handbook Cameroon 2024,p.18,DC refrigerator or freezer not covered by waiver
+Cameroon,pump,8413.81,0,0,0,0,official,GOGLA-APELCA Customs Handbook Cameroon 2024,p.19,DC solar pump
+Zambia,panel,8541.43,0,0,0,0,official,GOGLA Customs Handbook Zambia 2024 (2nd ed),p.9-14,duty suspended SI 17/2022; zero-rated SI 104/2021
+Zambia,battery,8507.60/8507.20,0,0,0,0,official,GOGLA Customs Handbook Zambia 2024 (2nd ed),p.13-15,
+Zambia,inverter_controller,8504.40/8537.10,0,0,0,0,official,GOGLA Customs Handbook Zambia 2024 (2nd ed),p.15,hybrid inverters with charge control (8504.40.90) pay 16% VAT
+Zambia,bos,8544.49/8536.50/8536.20,20,15,25,16,official,GOGLA Customs Handbook Zambia 2024 (2nd ed),p.15,cables 25%; switches and breakers 15%; VAT 16%; midpoint used
+Zambia,fridge,8418.29,25,25,25,16,official,GOGLA Customs Handbook Zambia 2024 (2nd ed),p.16,DC fridge or freezer
+Zambia,pump,8413.81,0,0,0,0,official,GOGLA Customs Handbook Zambia 2024 (2nd ed),p.9-10,DC pump irrigation: duty suspended SI 86/2019; zero-rated SI 104/2021
+Kenya,panel,8541.40,0,0,0,0,secondary,KEREA Solar PV Importation Guidelines 2019,p.19-23,exempt under EACCMA 5th Schedule and VAT Act First Schedule item 45
+Kenya,battery,8507.80/8507.20,0,0,0,0,secondary,KEREA Solar PV Importation Guidelines 2019,p.19-21,deep-cycle batteries exempt; VAT status of solar batteries changed by Finance Act 2025 (not verified)
+Kenya,inverter_controller,8504.40/8537.10,0,0,0,0,secondary,KEREA Solar PV Importation Guidelines 2019,p.20-22,
+Kenya,bos,7610.90,10,0,25,16,assumption,KEREA Solar PV Importation Guidelines 2019,p.20,mounting structures non-exempt; duty rate not given (range tested)
+Kenya,fridge,8418.29,25,25,35,16,secondary,KEREA 2019 (non-exempt status) + EAC CET 2022 via Janron Consult (rate),"KEREA p.7-8 (status); rate: secondary web source, no page",KRA treats solar fridges as non-exempt; CET rate from secondary source
+Kenya,pump,8413.70,0,0,10,16,secondary,KEREA 2019 (non-exempt status) + EAC CET 2022 via Janron Consult (rate),KEREA p.23,solar pump non-exempt; VAT 16%; CET 0% per secondary source
+Nigeria,panel,8541.43,0,0,10,0,secondary,ACE TAF Nigeria 2021; Electron Intelligence 2026,ACE TAF p.8-10,law 0% (8541) or 5% (8501); importers reported paying 10% and VAT in 2021; Electron 2026: 0% duty and VAT-exempt
+Nigeria,battery,8507.60,10,0,20,7.5,secondary,ACE TAF Nigeria 2021,p.7-10,batteries excluded from 2020 VAT order; duty not stated (range tested)
+Nigeria,inverter_controller,8504.40,0,0,20,0,secondary,Electron Intelligence 2026; ACE TAF Nigeria 2021,ACE TAF p.10,Electron: modules and inverters enter at 0% duty VAT-exempt; kits taxed at highest component rate up to 20%
+Nigeria,bos,8544.49/8536.50/8536.20,10,5,20,7.5,assumption,ECOWAS CET bands,no product-level source (ECOWAS CET band),range tested; HS code assumed as in Cameroon/Zambia handbooks (national tariff not checked)
+Nigeria,fridge,8418.29,20,10,20,7.5,secondary,ECOWAS CET band via importer guides,no product-level source (ECOWAS CET band),not exempt; range tested; HS code assumed as in Cameroon/Zambia handbooks (national tariff not checked)
+Nigeria,pump,8413.81,5,0,10,7.5,assumption,ACE TAF Nigeria 2021 recommends exempting solar pumps (so taxed),p.30,rate not stated (range tested); HS code assumed as in Cameroon/Zambia handbooks (national tariff not checked)
+Ghana,panel,8541.43,0,0,5,20,secondary,SEforALL Ghana Green Manufacturing Guide 2025,p.26,no duty on panels (5% if pre-assembled SHS); standard VAT applies; effective VAT ~20% after 2026 reform; 2027 budget proposes exemption
+Ghana,battery,8507,20,20,20,20,secondary,SEforALL Ghana Green Manufacturing Guide 2025,p.27,batteries 20% duty + standard VAT; 2027 budget proposes exemption; source gives no HS subheading (heading 8507 only)
+Ghana,inverter_controller,8504.40,10,0,20,20,assumption,ECOWAS CET bands,no product-level source (ECOWAS CET band),not stated (range tested)
+Ghana,bos,8544.49/8536.50/8536.20,10,5,20,20,assumption,ECOWAS CET bands,no product-level source (ECOWAS CET band),range tested; HS code assumed as in Cameroon/Zambia handbooks (national tariff not checked)
+Ghana,fridge,8418.29,20,10,20,20,secondary,ECOWAS CET band via importer guides,no product-level source (ECOWAS CET band),range tested; HS code assumed as in Cameroon/Zambia handbooks (national tariff not checked)
+Ghana,pump,8413.81,5,0,10,20,assumption,ECOWAS CET bands,no product-level source (ECOWAS CET band),range tested; HS code assumed as in Cameroon/Zambia handbooks (national tariff not checked)

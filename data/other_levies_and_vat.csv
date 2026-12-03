@@ -1,0 +1,6 @@
+country,standard_vat_pct,other_levies_pct,status,source,note
+Cameroon,19.25,1.35,official,GOGLA-APELCA Customs Handbook Cameroon 2024 (p.18 VAT; fees section),import verification 0.95% of FOB + conformity certificate 0.27-0.45% of FOB (0.40% used); per-container fixed fees ignored
+Zambia,16,0,official (VAT) / not documented (levies),GOGLA Customs Handbook Zambia 2024,other import fees not documented in source; set to 0 and listed as a limitation
+Kenya,16,0,official (VAT) / not documented (levies),KEREA 2019 p.5,Import Declaration Fee and Railway Development Levy not documented in our sources; set to 0 and listed as a limitation
+Nigeria,7.5,0.5,official (VAT) / secondary (levy),ACE TAF Nigeria 2021 p.7; Electron Intelligence 2026,ECOWAS Community Levy 0.5%; CISS and port surcharge not documented
+Ghana,20,3.0,secondary,EY Ghana 2026 budget alert; GTAI Ghana customs report,effective VAT ~20% after Jan 2026 (15% + NHIL 2.5% + GETFund 2.5%); ECOWAS levy 0.5% + Special Import Levy 2% + EDIF levy 0.5%
