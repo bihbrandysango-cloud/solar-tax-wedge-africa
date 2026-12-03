@@ -12,7 +12,7 @@ Zambia,bos,8544.49/8536.50/8536.20,20,15,25,16,official,GOGLA Customs Handbook Z
 Zambia,fridge,8418.29,25,25,25,16,official,GOGLA Customs Handbook Zambia 2024 (2nd ed),p.16,DC fridge or freezer
 Zambia,pump,8413.81,0,0,0,0,official,GOGLA Customs Handbook Zambia 2024 (2nd ed),p.9-10,DC pump irrigation: duty suspended SI 86/2019; zero-rated SI 104/2021
 Kenya,panel,8541.40,0,0,0,0,secondary,KEREA Solar PV Importation Guidelines 2019,p.19-23,exempt under EACCMA 5th Schedule and VAT Act First Schedule item 45
-Kenya,battery,8507.80/8507.20,0,0,0,0,secondary,KEREA Solar PV Importation Guidelines 2019,p.19-21,deep-cycle batteries exempt; VAT status of solar batteries changed by Finance Act 2025 (not verified)
+Kenya,battery,8507.80/8507.20,0,0,0,0,secondary,KEREA Solar PV Importation Guidelines 2019,p.19-21,deep-cycle batteries exempt; Finance Act 2026 limits VAT zero rating to batteries under heading 8507.60 (lithium-ion) from 1 July 2026 (EY tax alert)
 Kenya,inverter_controller,8504.40/8537.10,0,0,0,0,secondary,KEREA Solar PV Importation Guidelines 2019,p.20-22,
 Kenya,bos,7610.90,10,0,25,16,assumption,KEREA Solar PV Importation Guidelines 2019,p.20,mounting structures non-exempt; duty rate not given (range tested)
 Kenya,fridge,8418.29,25,25,35,16,secondary,KEREA 2019 (non-exempt status) + EAC CET 2022 via Janron Consult (rate),"KEREA p.7-8 (status); rate: secondary web source, no page",KRA treats solar fridges as non-exempt; CET rate from secondary source
